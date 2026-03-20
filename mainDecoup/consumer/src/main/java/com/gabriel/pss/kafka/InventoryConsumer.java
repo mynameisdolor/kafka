@@ -2,7 +2,7 @@ package com.gabriel.pss.kafka;
 
 import com.gabriel.pss.payload.Order;
 import com.gabriel.pss.payload.Item;
-import com.gabriel.pss.payload.product;
+import com.gabriel.pss.payload.Product;
 import com.gabriel.pss.repository.ProductRepository;
 import org.springframework.kafka.annotation.KafkaListener;
 import org.springframework.stereotype.Service;
