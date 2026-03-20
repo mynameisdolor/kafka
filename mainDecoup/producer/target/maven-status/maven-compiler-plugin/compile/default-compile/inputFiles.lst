@@ -1,0 +1,3 @@
+/app/mainDecoup/producer/src/main/java/com/gabriel/pss/kafka/JsonKafkaProducer.java
+/app/mainDecoup/producer/src/main/java/com/gabriel/pss/controller/JsonMessageController.java
+/app/mainDecoup/producer/src/main/java/com/gabriel/pss/Main.java

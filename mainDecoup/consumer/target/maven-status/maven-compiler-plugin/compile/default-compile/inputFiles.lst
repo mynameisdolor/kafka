@@ -1,0 +1,7 @@
+/app/mainDecoup/consumer/src/main/java/com/gabriel/pss/kafka/InventoryConsumer.java
+/app/mainDecoup/consumer/src/main/java/com/gabriel/pss/config/KafkaTopicConfig.java
+/app/mainDecoup/consumer/src/main/java/com/gabriel/pss/Main.java
+/app/mainDecoup/consumer/src/main/java/com/gabriel/pss/repository/ProductRepository.java
+/app/mainDecoup/consumer/src/main/java/com/gabriel/pss/kafka/KafkaConsumer.java
+/app/mainDecoup/consumer/src/main/java/com/gabriel/pss/kafka/JsonKafkaConsumer.java
+/app/mainDecoup/consumer/src/main/java/com/gabriel/pss/repository/OrderRepository.java
